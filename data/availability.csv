@@ -1,0 +1,7 @@
+resource_id,date,start_time,end_time,status
+STUDIO,2027-03-10,10:00,11:00,available
+STUDIO,2027-03-10,11:00,12:00,unavailable
+WORKROOM,2027-03-10,13:00,14:00,available
+WORKROOM,2027-03-11,13:00,14:00,unavailable
+PRINTER3D,2027-03-10,10:00,11:00,available
+PRINTER3D,2027-03-11,14:00,15:00,available

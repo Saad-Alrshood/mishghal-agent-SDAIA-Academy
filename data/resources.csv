@@ -1,0 +1,4 @@
+resource_id,resource_name,requires_safety
+STUDIO,Recording studio,false
+WORKROOM,Workroom,false
+PRINTER3D,3D printer,true
