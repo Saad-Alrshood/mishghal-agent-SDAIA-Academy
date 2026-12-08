@@ -199,3 +199,14 @@ confirming the old details records nothing, "أبيه" (I want it) is not a conf
 - **In-memory state.** Sessions and the mock log live in memory and reset when the notebook restarts. The availability table is not updated after a test request is recorded, because the data must stay unchanged.
 - **One draft per session.** A session holds one current draft; a new or changed request replaces it.
 - **Simulation only.** No real calendar, messages, login or production database. A request number is a test number, not a real booking.
+
+Run in Google Colab
+Open the Mishghal notebook directly in Google Colab:
+[https://colab.research.google.com/github/Saad-Alrshood/mishghal-agent-SDAIA-Academy/blob/main/Mishghal.ipynb?utm_source=chatgpt.com](https://colab.research.google.com/github/Saad-Alrshood/mishghal-agent-SDAIA-Academy/blob/main/Mishghal.ipynb)
+
+SDAIA Academy
+This project was developed as a learning project using the materials and concepts from SDAIA Academy's AE-203 course.
+https://sdaia.gov.sa/ar/Sectors/BuildingCapacity/academy/Pages/default.aspx
+https://github.com/SDAIAAcademy
+
+#SDAIAAcademy
